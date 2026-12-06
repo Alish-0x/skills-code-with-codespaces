@@ -1,4 +1,5 @@
 {
+  "_comment": "MLH GitHub Skills — Code with Codespaces",
   "name": "Basic Dev Environment",
   "image": "mcr.microsoft.com/devcontainers/base:debian",
   "features": {
